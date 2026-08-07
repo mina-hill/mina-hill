@@ -44,7 +44,7 @@ CS student at **FAST NUCES** with hands-on experience shipping production AI sys
 
 - Built a production **RAG system** that auto-syncs Google Drive documents into ChromaDB through background OAuth workers, tracks metadata to avoid redundant re-embedding, and serves answers through FastAPI backed by OpenAI + LLaMA embeddings — fully Dockerized.
 - Developed a **voice-enabled restaurant ordering agent** — LangGraph for multi-turn conversation state, LangChain for tool calls, Google TTS/STT for real-time voice over WebSockets.
-- Set up **MCP servers over HTTP** with FastAPI and Tavily so AI assistants like Cursor can pull live web search as structured, schema-validated tool calls — see [`mcp-streamable-http`](https://github.com/mina-hill/mcp-streamable-http) below.
+- Set up **MCP servers over HTTP** with FastAPI and Tavily so AI assistants like Cursor can pull live web search as structured, schema-validated tool calls — see [`MCP-Servers-over-Streamable-HTTP`](https://github.com/mina-hill/MCP-Servers-over-Streamable-HTTP) below.
 - Built multi-step **agentic reasoning pipelines** with LangGraph and Groq-hosted LLaMA, experimenting with tool use, memory, and multi-agent state flow.
 
 ## Featured Projects
@@ -53,10 +53,10 @@ CS student at **FAST NUCES** with hands-on experience shipping production AI sys
 
 | Project | What it does |
 |---|---|
-| [**infyma_aihackathon**](https://github.com/mina-hill/infyma_aihackathon) | Diabetic retinopathy detection — fine-tuned DenseNet-121, 65% test accuracy across 5 severity classes. Built for Infyma AI Hackathon 2025. |
-| [**MerkleTree**](https://github.com/mina-hill/MerkleTree) | SHA-256 Merkle tree integrity verifier over Amazon review datasets, with a Tkinter GUI and chunked level-based export for large trees. |
-| [**Plagiarism-Checker**](https://github.com/mina-hill/Plagiarism-Checker) | Cosine-similarity document plagiarism detector, written in raw C-style arrays/pointers. |
-| [**mcp-streamable-http**](https://github.com/mina-hill/mcp-streamable-http) | Multiple MCP servers mounted in one FastAPI app, served over streamable HTTP. |
+| [**Diabetic-Retinopathy-Detection-DenseNet121**](https://github.com/mina-hill/Diabetic-Retinopathy-Detection-DenseNet121) | Diabetic retinopathy detection — fine-tuned DenseNet-121, 65% test accuracy across 5 severity classes. Built for Infyma AI Hackathon 2025. |
+| [**Amazon-Review-Merkle-Tree-Integrity-Verifier**](https://github.com/mina-hill/Amazon-Review-Merkle-Tree-Integrity-Verifier) | SHA-256 Merkle tree integrity verifier over Amazon review datasets, with a Tkinter GUI and chunked level-based export for large trees. |
+| [**Cosine-Similarity-Document-Plagiarism-Checker**](https://github.com/mina-hill/Cosine-Similarity-Document-Plagiarism-Checker) | Cosine-similarity document plagiarism detector, written in raw C-style arrays/pointers. |
+| [**MCP-Servers-over-Streamable-HTTP**](https://github.com/mina-hill/MCP-Servers-over-Streamable-HTTP) | Multiple MCP servers mounted in one FastAPI app, served over streamable HTTP. |
 
 *Also shipped: a chest X-ray pneumonia classifier (custom CNN vs. MobileNetV2 transfer learning, 88% test accuracy / 0.96 recall, interpreted with Grad-CAM) and a production Google Drive → RAG pipeline during my internship — both closed-source / private.*
 
@@ -64,15 +64,15 @@ CS student at **FAST NUCES** with hands-on experience shipping production AI sys
 
 | Project | What it does |
 |---|---|
-| [**csms**](https://github.com/mina-hill/csms) | Chicken Shed Management System — Spring Boot 3 + React + PostgreSQL, tracking flocks from procurement to sale with live P&L, FCR, and mortality reports. |
-| [**TravelEase**](https://github.com/mina-hill/TravelEase) | C# WinForms travel-booking system connecting travellers, activity providers, and tour operators. |
-| [**Mini-Story-Platform**](https://github.com/mina-hill/Mini-Story-Platform) | A Medium/Substack-style publishing app — Node.js + Express + SQLite, JWT auth, trending algorithm. |
-| [**Flutter-ToDo-App**](https://github.com/mina-hill/Flutter-ToDo-App) | Cross-platform MVVM to-do app built with Flutter + Provider. |
-| [**Clothing-Website**](https://github.com/mina-hill/Clothing-Website) · [**portfolio-site**](https://github.com/mina-hill/portfolio-site) | Static HTML/CSS sites — a themed clothing storefront and this profile's companion portfolio page. |
+| [**Chicken-Shed-Management-System**](https://github.com/mina-hill/Chicken-Shed-Management-System) | Chicken Shed Management System — Spring Boot 3 + React + PostgreSQL, tracking flocks from procurement to sale with live P&L, FCR, and mortality reports. |
+| [**TravelEase-Desktop-Travel-Booking-System**](https://github.com/mina-hill/TravelEase-Desktop-Travel-Booking-System) | C# WinForms travel-booking system connecting travellers, activity providers, and tour operators. |
+| [**Minimalist-Story-Publishing-Platform**](https://github.com/mina-hill/Minimalist-Story-Publishing-Platform) | A Medium/Substack-style publishing app — Node.js + Express + SQLite, JWT auth, trending algorithm. |
+| [**Flutter-MVVM-ToDo-List-App**](https://github.com/mina-hill/Flutter-MVVM-ToDo-List-App) | Cross-platform MVVM to-do app built with Flutter + Provider. |
+| [**Raven-Attire-Clothing-Store-Website**](https://github.com/mina-hill/Raven-Attire-Clothing-Store-Website) · [**Minahil-Kashif-Personal-Portfolio-Website**](https://github.com/mina-hill/Minahil-Kashif-Personal-Portfolio-Website) | Static HTML/CSS sites — a themed clothing storefront and this profile's companion portfolio page. |
 
 ### University Coursework
 
-[**DAA-Algorithm-Suite**](https://github.com/mina-hill/DAA-Algorithm-Suite) (adaptive string matching, Aho-Corasick, suffix-array compression) · [**OOP-Coursework**](https://github.com/mina-hill/OOP-Coursework) (a composition-based computer-assembly simulation) · [**Console-Based-Text-Editor**](https://github.com/mina-hill/Console-Based-Text-Editor) (2D linked-node console editor) · [**Centipede-Clone**](https://github.com/mina-hill/Centipede-Clone) (SFML arcade game clone)
+[**Design-and-Analysis-of-Algorithms-Suite**](https://github.com/mina-hill/Design-and-Analysis-of-Algorithms-Suite) (adaptive string matching, Aho-Corasick, suffix-array compression) · [**Object-Oriented-Programming-Coursework-Projects**](https://github.com/mina-hill/Object-Oriented-Programming-Coursework-Projects) (a composition-based computer-assembly simulation) · [**Console-Based-2D-Linked-List-Text-Editor**](https://github.com/mina-hill/Console-Based-2D-Linked-List-Text-Editor) (2D linked-node console editor) · [**Centipede-Arcade-Game-Clone-SFML-CPP**](https://github.com/mina-hill/Centipede-Arcade-Game-Clone-SFML-CPP) (SFML arcade game clone) · [**Plant_vs_Zombies**](https://github.com/mina-hill/Plant_vs_Zombies) (group-project SFML clone — added SnowPea/Repeater plants and level-1 mechanics)
 
 ### Team Collaborations
 
