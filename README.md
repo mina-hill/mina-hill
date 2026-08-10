@@ -24,6 +24,29 @@ CS student at **FAST NUCES** with hands-on experience shipping production AI sys
 - 🕌 **Head of Events**, FAST Islamic Society — 2025 to Present
 - 🤝 **Lead of Operations**, Bait ul Noor Welfare Initiative — 2025 to Present
 
+## Experience
+
+### Journey so far
+
+```mermaid
+timeline
+    title Journey so far
+    2020 – 2022 : A Levels (Physics, Maths, Chemistry) — Roots IVY International School
+    2023 : Started BS Computer Science — FAST NUCES Islamabad
+    2024 : Plant vs. Zombies — OOP coursework (group project)
+         : Console-based text editor — Data Structures coursework
+    2025 : AI Engineering Intern — Codistan Ventures (RAG, LangGraph agents, MCP servers)
+         : Diabetic Retinopathy Detection — Infyma AI Hackathon 2025
+         : Head of Events — FAST Islamic Society
+         : Lead of Operations — Bait ul Noor Welfare Initiative
+         : Amazon Review Merkle Tree Integrity Verifier
+    2026 : Chicken Shed Management System — full-stack farm ops platform
+         : Minimalist Story Publishing Platform
+         : Algorithms & OOP coursework suites
+```
+
+*(Years reflect real first-commit dates on each project's repo, cross-checked against the internship/leadership dates on my resume — not guessed.)*
+
 ## Tech Stack
 
 <p align="center">
