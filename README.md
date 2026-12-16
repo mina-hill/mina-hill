@@ -5,106 +5,95 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/minahil-kashif-1117mk"><img src="https://img.shields.io/badge/LinkedIn-minahil--kashif-4C72B0?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:minahilkashif1117@gmail.com"><img src="https://img.shields.io/badge/Email-minahilkashif1117%40gmail.com-DD8452?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://mina-hill.github.io/portfolio-site/"><img src="https://img.shields.io/badge/Portfolio-mina--hill.github.io-4C9F8A?style=flat-square&logo=googlechrome&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Islamabad%2C%20Pakistan-8172B2?style=flat-square&logo=googlemaps&logoColor=white" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1400&color=4C72B0&center=true&vCenter=true&width=680&lines=Building+RAG+pipelines+%26+voice-enabled+LLM+agents;Training+CNNs+for+medical+imaging+classification;Shipping+FastAPI+%2B+React+%2B+Spring+Boot+full-stack+apps;CS+student+at+FAST+NUCES+Islamabad" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1400&color=4C72B0&center=true&vCenter=true&width=680&lines=Building+LLM+agents+that+show+their+work;RAG+pipelines%2C+MCP+servers+and+multi-agent+systems;Medical+imaging+models+with+Grad-CAM;CUDA%2C+OpenACC+and+OpenMP+for+HPC" alt="Typing SVG" />
 </p>
 
-CS student at **FAST NUCES** with hands-on experience shipping production AI systems — RAG pipelines, voice-enabled LLM agents, and medical imaging classifiers. Comfortable working across the stack, from model training to FastAPI deployment. Drawn to problems that need to be understood deeply, not just patched until they run.
+I build AI systems that have to work outside a notebook: RAG pipelines, LLM agents, and medical imaging models, plus the backends that run them. What I keep coming back to is verifiability, so my agents ground their wording in evidence, my trust engine reports its own uncertainty, and my X-ray classifier shows which lung regions drove its call. Open to AI, backend, full-stack and HPC roles, and to internships.
 
 ---
 
 ## Currently
 
-- 🎓 **BS Computer Science**, FAST NUCES Islamabad — 2023 to Present
-- 💼 **AI Engineering Intern**, Codistan Ventures — Jan 2025 to Jun 2025
-- 🕌 **Head of Events**, FAST Islamic Society — 2025 to Present
-- 🤝 **Lead of Operations**, Bait ul Noor Welfare Initiative — 2025 to Present
+- 🎓 **BS Computer Science**, FAST NUCES Islamabad, 2023 to present
+- 🏘️ **Final Year Project:** Digital Mohalla, a trust-based lending platform for neighbours ([live demo](https://digitalmohalla-web.onrender.com))
+- 🕌 **Secretary of Events and Decor**, FAST Islamic Society, Aug 2026 to present
+- 🤝 **Lead of Operations**, Bait ul Noor Welfare Initiative, 2025 to present
 
 ## Experience
 
-### Journey so far
+**AI Engineering Intern @ Codistan Ventures, Islamabad** (Jul to Aug 2025)
 
-```mermaid
-timeline
-    title Journey so far
-    2020 – 2022 : A Levels (Physics, Maths, Chemistry) — Roots IVY International School
-    2023 : Started BS Computer Science — FAST NUCES Islamabad
-    2024 : Plant vs. Zombies — OOP coursework (group project)
-         : Console-based text editor — Data Structures coursework
-    2025 : AI Engineering Intern — Codistan Ventures (RAG, LangGraph agents, MCP servers)
-         : Diabetic Retinopathy Detection — Infyma AI Hackathon 2025
-         : Head of Events — FAST Islamic Society
-         : Lead of Operations — Bait ul Noor Welfare Initiative
-         : Amazon Review Merkle Tree Integrity Verifier
-    2026 : Chicken Shed Management System — full-stack farm ops platform
-         : Minimalist Story Publishing Platform
-         : Algorithms & OOP coursework suites
-```
+- Built a production **RAG system** that auto-syncs Google Drive PDFs and DOCX into ChromaDB through background OAuth workers, with metadata tracking to avoid redundant re-embedding, and a FastAPI Q&A endpoint over OpenAI and LLaMA embeddings. Fully Dockerized.
+- Developed a **voice-enabled restaurant ordering agent**: LangGraph for multi-turn state, LangChain for tool orchestration, Google TTS/STT for real-time voice over WebSockets.
+- Implemented **MCP servers over HTTP** with FastAPI and Tavily so assistants like Cursor can use live web search as schema-validated tools ([repo](https://github.com/mina-hill/MCP-Servers-over-Streamable-HTTP)).
+- Built multi-step **agentic reasoning pipelines** with LangGraph and Groq-hosted LLaMA, exploring tool use, memory and multi-agent state.
 
-*(Years reflect real first-commit dates on each project's repo, cross-checked against the internship/leadership dates on my resume — not guessed.)*
+## Featured projects
 
-## Tech Stack
+| Project | What it is | Proof |
+|---|---|---|
+| [**Digital Mohalla**](https://github.com/Areeba444/DigitalMohalla) · [live](https://digitalmohalla-web.onrender.com) *(FYP, team)* | Neighbourhood lending and donation platform whose core is a trust and risk engine: it decides if a handover is safe from sparse, possibly manipulated evidence, reports its uncertainty, and recommends safeguards or a moderator. I own moderation, evaluation and the apps. | 623 backend tests · 97% coverage · CI/CD to Render |
+| [**GigBid**](https://github.com/mina-hill/GigSim) · [live](https://gigsim.onrender.com) *(solo)* | Multi-agent freelancer copilot: LangGraph agents find jobs, judge if they're worth bidding on, write evidence-grounded proposals and handle client chat, with a human approving every message. | 42/42 planted prompt injections flagged · 0/42 false alarms |
+| **Google Drive RAG QA** *(internship, private)* | Q&A over a Drive folder, grounded in the documents, with background sync into ChromaDB. | Production RAG · Dockerized |
+| [**TrajectoryCoach**](https://github.com/Areeba444/TrajectoryCoach) *(research, group head)* | An agent that watches a learner's IDE activity and decides whether to ask one metacognitive question or stay quiet, with a timing gate and an evidence floor. | Interruptions 0.127 → 0.021 · unsupported claims 55% → 0% |
+| **Voice Restaurant Agent** *(internship, private)* | Voice ordering agent that holds state across turns, with concurrent WebSocket callers. | Real-time STT/TTS |
+| [**Pneumonia Detection**](https://github.com/mina-hill/pneumonia-detection) *(research)* | Chest X-ray classifier: a from-scratch CNN vs. MobileNetV2 transfer learning, with Grad-CAM overlays. | 88% accuracy · 0.96 pneumonia recall |
+
+### Systems and HPC
+
+| Project | What it is |
+|---|---|
+| [**KLT Feature Tracker on the GPU**](https://github.com/AdeenaZaib/KLT-Feature-Tracking) *(team)* | Profiled with gprof, ported the hot paths to CUDA, then OpenACC, profiled with Nsight. **16.7 s → 2.8 s** on the large dataset. |
+| [**Cache-Aware Parallel FFT**](https://github.com/Areeba444/cache-aware-parallel-fft) *(team)* | Cooley-Tukey FFT for big-integer multiplication, layered with OpenMP, cache tiling and AVX2. I ran the benchmarks and the roofline analysis (memory-bound at ~19 GFLOP/s). |
+
+### More work
+
+- **AI/ML:** [Diabetic Retinopathy Detection](https://github.com/mina-hill/Diabetic-Retinopathy-Detection-DenseNet121) (Infyma AI Hackathon 2025) · [Dyslexia AI Tutor](https://github.com/areeshahussain22/dyslexia-ai-tutor) (Atomcamp Hackathon 2026, multi-agent RAG built in 4 hours) · [RACE Quiz Lab](https://github.com/Fatima-Khursheed20/race_rc_proj) (team)
+- **Full-stack:** Chicken Shed Management System (Spring Boot 3, React 19, PostgreSQL; in active development, private) · [ShopSmart](https://github.com/Seeratzahra500/ShopSmart) (team; JWT refresh rotation, atomic checkout, Jest suite) · [Minimalist Story Publishing Platform](https://github.com/mina-hill/Minimalist-Story-Publishing-Platform)
+- **Algorithms and compilers:** [KuchBhi lexer](https://github.com/bohathassan/CompilerConstruction-) · [Merkle Tree Verifier](https://github.com/mina-hill/Amazon-Review-Merkle-Tree-Integrity-Verifier) · [DAA Suite](https://github.com/mina-hill/Design-and-Analysis-of-Algorithms-Suite) · [2D Linked List Text Editor](https://github.com/mina-hill/Console-Based-2D-Linked-List-Text-Editor) · [Plagiarism Checker](https://github.com/mina-hill/Cosine-Similarity-Document-Plagiarism-Checker)
+- **Desktop, mobile, games:** [TravelEase](https://github.com/mina-hill/TravelEase-Desktop-Travel-Booking-System) · [Flutter MVVM To-Do](https://github.com/mina-hill/Flutter-MVVM-ToDo-List-App) · [Plants vs Zombies](https://github.com/mina-hill/Plant_vs_Zombies) · [Centipede](https://github.com/mina-hill/Centipede-Arcade-Game-Clone-SFML-CPP)
+
+## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,fastapi,react,nextjs,nodejs,spring,tensorflow,docker,git,github,vscode,postgres,mongodb,tailwind,flutter" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts,fastapi,react,nextjs,nodejs,spring,tensorflow,docker,postgres,mongodb,redis,tailwind,flutter,git" />
 </p>
 
 | Area | Tools |
 |---|---|
-| **Languages** | Python, C++, Java, JavaScript, SQL |
-| **AI / ML** | TensorFlow, Keras, scikit-learn, CNNs, MobileNetV2, Grad-CAM |
-| **LLM / Agents** | LangChain, LangGraph, OpenAI API, Groq (LLaMA), RAG (ChromaDB, FAISS), MCP, Tavily |
-| **Backend** | FastAPI, WebSockets, Spring Boot, Node.js, Express, Docker |
-| **Frontend** | React, Next.js, Tailwind CSS |
+| **Languages** | Python, C++, SQL, Java, JavaScript, TypeScript, C#, Dart |
+| **LLM / agents** | LangGraph, LangChain, RAG (ChromaDB, FAISS), MCP, OpenAI API, Groq (LLaMA), Tavily |
+| **ML / vision** | TensorFlow, Keras, scikit-learn, CNNs, MobileNetV2, DenseNet121, Grad-CAM |
+| **Backend** | FastAPI, Spring Boot, Node.js, Express, WebSockets, PostgreSQL, MongoDB, SQL Server |
+| **Frontend** | React, Next.js, React Native (Expo), Tailwind CSS, Streamlit |
+| **Systems & HPC** | CUDA, OpenACC, OpenMP, pthreads, Nsight, Docker |
 
-## Experience Highlights
+## Journey so far
 
-**AI Engineering Intern @ Codistan Ventures**
+```mermaid
+timeline
+    title Journey so far
+    2020 – 2022 : A Levels (Physics, Maths, Chemistry), Roots IVY International School
+    2023 : Started BS Computer Science, FAST NUCES Islamabad
+    2024 : Flutter Bootcamp '24
+         : Plants vs Zombies and the linked-list text editor (coursework)
+    2025 : Infyma AI Hackathon, diabetic retinopathy detection
+         : AI Engineering Intern, Codistan Ventures (Jul to Aug)
+         : KLT feature tracker on the GPU
+         : Head of Events, FAST Islamic Society
+         : Lead of Operations, Bait ul Noor Welfare Initiative
+    2026 : Atomcamp Hackathon, Dyslexia AI Tutor
+         : TrajectoryCoach research paper (group head)
+         : GigBid multi-agent copilot
+         : Digital Mohalla FYP, live demo
+         : Secretary of Events and Decor, FAST Islamic Society
+```
 
-- Built a production **RAG system** that auto-syncs Google Drive documents into ChromaDB through background OAuth workers, tracks metadata to avoid redundant re-embedding, and serves answers through FastAPI backed by OpenAI + LLaMA embeddings — fully Dockerized.
-- Developed a **voice-enabled restaurant ordering agent** — LangGraph for multi-turn conversation state, LangChain for tool calls, Google TTS/STT for real-time voice over WebSockets.
-- Set up **MCP servers over HTTP** with FastAPI and Tavily so AI assistants like Cursor can pull live web search as structured, schema-validated tool calls — see [`MCP-Servers-over-Streamable-HTTP`](https://github.com/mina-hill/MCP-Servers-over-Streamable-HTTP) below.
-- Built multi-step **agentic reasoning pipelines** with LangGraph and Groq-hosted LLaMA, experimenting with tool use, memory, and multi-agent state flow.
-
-## Featured Projects
-
-### AI / ML
-
-| Project | What it does |
-|---|---|
-| [**Diabetic-Retinopathy-Detection-DenseNet121**](https://github.com/mina-hill/Diabetic-Retinopathy-Detection-DenseNet121) | Diabetic retinopathy detection — fine-tuned DenseNet-121, 65% test accuracy across 5 severity classes. Built for Infyma AI Hackathon 2025. |
-| [**Amazon-Review-Merkle-Tree-Integrity-Verifier**](https://github.com/mina-hill/Amazon-Review-Merkle-Tree-Integrity-Verifier) | SHA-256 Merkle tree integrity verifier over Amazon review datasets, with a Tkinter GUI and chunked level-based export for large trees. |
-| [**Cosine-Similarity-Document-Plagiarism-Checker**](https://github.com/mina-hill/Cosine-Similarity-Document-Plagiarism-Checker) | Cosine-similarity document plagiarism detector, written in raw C-style arrays/pointers. |
-| [**MCP-Servers-over-Streamable-HTTP**](https://github.com/mina-hill/MCP-Servers-over-Streamable-HTTP) | Multiple MCP servers mounted in one FastAPI app, served over streamable HTTP. |
-
-*Also shipped: a chest X-ray pneumonia classifier (custom CNN vs. MobileNetV2 transfer learning, 88% test accuracy / 0.96 recall, interpreted with Grad-CAM) and a production Google Drive → RAG pipeline during my internship — both closed-source / private.*
-
-### Software
-
-| Project | What it does |
-|---|---|
-| [**Chicken-Shed-Management-System**](https://github.com/mina-hill/Chicken-Shed-Management-System) | Chicken Shed Management System — Spring Boot 3 + React + PostgreSQL, tracking flocks from procurement to sale with live P&L, FCR, and mortality reports. |
-| [**TravelEase-Desktop-Travel-Booking-System**](https://github.com/mina-hill/TravelEase-Desktop-Travel-Booking-System) | C# WinForms travel-booking system connecting travellers, activity providers, and tour operators. |
-| [**Minimalist-Story-Publishing-Platform**](https://github.com/mina-hill/Minimalist-Story-Publishing-Platform) | A Medium/Substack-style publishing app — Node.js + Express + SQLite, JWT auth, trending algorithm. |
-| [**Flutter-MVVM-ToDo-List-App**](https://github.com/mina-hill/Flutter-MVVM-ToDo-List-App) | Cross-platform MVVM to-do app built with Flutter + Provider. |
-| [**Raven-Attire-Clothing-Store-Website**](https://github.com/mina-hill/Raven-Attire-Clothing-Store-Website) · [**Minahil-Kashif-Personal-Portfolio-Website**](https://github.com/mina-hill/Minahil-Kashif-Personal-Portfolio-Website) | Static HTML/CSS sites — a themed clothing storefront and this profile's companion portfolio page. |
-
-### University Coursework
-
-[**Design-and-Analysis-of-Algorithms-Suite**](https://github.com/mina-hill/Design-and-Analysis-of-Algorithms-Suite) (adaptive string matching, Aho-Corasick, suffix-array compression) · [**Object-Oriented-Programming-Coursework-Projects**](https://github.com/mina-hill/Object-Oriented-Programming-Coursework-Projects) (a composition-based computer-assembly simulation) · [**Console-Based-2D-Linked-List-Text-Editor**](https://github.com/mina-hill/Console-Based-2D-Linked-List-Text-Editor) (2D linked-node console editor) · [**Centipede-Arcade-Game-Clone-SFML-CPP**](https://github.com/mina-hill/Centipede-Arcade-Game-Clone-SFML-CPP) (SFML arcade game clone) · [**Plant_vs_Zombies**](https://github.com/mina-hill/Plant_vs_Zombies) (group-project SFML clone — added SnowPea/Repeater plants and level-1 mechanics)
-
-### Team Collaborations
-
-| Project | My contribution |
-|---|---|
-| [**RACE Quiz Lab**](https://github.com/Fatima-Khursheed20/race_rc_proj) *(team repo)* | AI quiz generation pipeline on the RACE dataset — built the answer-verification and distractor/hint-generation models plus the Streamlit UI. |
-| [**ShopSmart**](https://github.com/Seeratzahra500/ShopSmart) *(team repo)* | Multi-tenant e-commerce platform (Next.js, Express, MongoDB) — JWT auth with refresh rotation, checkout with atomic stock decrement, and the Jest/Supertest test suite. |
-
-## GitHub Activity
+## GitHub activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=mina-hill&theme=default&hide_border=true&background=FCFCFB&ring=4C72B0&fire=DD8452&currStreakLabel=4C72B0" alt="GitHub streak stats" />
@@ -116,7 +105,3 @@ timeline
     <img src="https://raw.githubusercontent.com/mina-hill/mina-hill/output/snake.svg" alt="Contribution snake animation" width="100%" />
   </picture>
 </p>
-
----
-
-<p align="center"><i>Drawn to problems that need to be understood deeply, not just patched until they run.</i></p>
