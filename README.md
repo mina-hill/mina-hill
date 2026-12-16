@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/minahil-kashif-1117mk"><img src="https://img.shields.io/badge/LinkedIn-minahil--kashif-4C72B0?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:minahilkashif1117@gmail.com"><img src="https://img.shields.io/badge/Email-minahilkashif1117%40gmail.com-DD8452?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://portfolio-mina-hills-projects.vercel.app"><img src="https://img.shields.io/badge/Portfolio-minahil--kashif-4C9F8A?style=flat-square&logo=googlechrome&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Islamabad%2C%20Pakistan-8172B2?style=flat-square&logo=googlemaps&logoColor=white" />
 </p>
 
@@ -56,6 +57,8 @@ I build AI systems that have to work outside a notebook: RAG pipelines, LLM agen
 - **Full-stack:** Chicken Shed Management System (Spring Boot 3, React 19, PostgreSQL; in active development, private) · [ShopSmart](https://github.com/Seeratzahra500/ShopSmart) (team; JWT refresh rotation, atomic checkout, Jest suite) · [Minimalist Story Publishing Platform](https://github.com/mina-hill/Minimalist-Story-Publishing-Platform)
 - **Algorithms and compilers:** [KuchBhi lexer](https://github.com/bohathassan/CompilerConstruction-) · [Merkle Tree Verifier](https://github.com/mina-hill/Amazon-Review-Merkle-Tree-Integrity-Verifier) · [DAA Suite](https://github.com/mina-hill/Design-and-Analysis-of-Algorithms-Suite) · [2D Linked List Text Editor](https://github.com/mina-hill/Console-Based-2D-Linked-List-Text-Editor) · [Plagiarism Checker](https://github.com/mina-hill/Cosine-Similarity-Document-Plagiarism-Checker)
 - **Desktop, mobile, games:** [TravelEase](https://github.com/mina-hill/TravelEase-Desktop-Travel-Booking-System) · [Flutter MVVM To-Do](https://github.com/mina-hill/Flutter-MVVM-ToDo-List-App) · [Plants vs Zombies](https://github.com/mina-hill/Plant_vs_Zombies) · [Centipede](https://github.com/mina-hill/Centipede-Arcade-Game-Clone-SFML-CPP)
+
+Full list with write-ups: **[portfolio](https://portfolio-mina-hills-projects.vercel.app)**.
 
 ## Tech stack
 
